@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<!--=============== font awersome cdn ============-->
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <title>Event Planing Website</title>
+</head>
+<body>
+<!-- =======================header start =======================-->
+<header class="head">
+    <a href="#" class="logo">Kroco-france</a>
+
+    <nav class="navbar">
+        <a href="#Home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#price" class="nav-link">Price</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#review" class="nav-link">Review</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="search-container">
+        <input type="search" placeholder="Rechercher un événement..." class="search-input">
+        <i class="fas fa-search search-icon"></i>
+    </div>
+
+    <div class="menu">
+        <i class="fas fa-bars"></i>
+    </div>
+</header>
+
+<!-- ==================Section ==================-->
+<section class="home" id="Home">
+    <div class="content">
+        <p>Organisons votre prochain événement</p>
+        <h3>
+            Des moments inoubliables, organisés avec nous 
+            <i class="fa-solid fa-heart heart-icon"></i>
+        </h3>
+        <a href="#" class="btn">Planifier maintenant</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <!-- Titre dans la fleur (sans image) -->
+    <div class="about-title">
+        <div class="about-title-frame">
+            <h1 class="heading">À <span>Propos</span></h1>
+        </div>
+    </div>
+
+    <!-- Contenu image gauche / texte droite -->
+    <div class="about-container">
+        <div class="about-image card-lift">
+            <img src="images/image9.jpeg" alt="Événement">
+        </div>
+        <div class="about-content">
+            <h3>Apprenez à nous connaître</h3>
+            <p>
+                Nous créons et organisons des événements sur mesure, pensés dans les moindres détails 
+                pour vous offrir des souvenirs uniques. De l’idée à la réalisation, notre équipe vous 
+                accompagne avec créativité, rigueur et passion.
+            </p>
+            <a href="#" class="btn">Découvrir plus</a>
+        </div>
+    </div>
+</section>
+
+<!--============================ Gallery ============================-->
+<section class="services" id="services">
+    <div class="about-title-frame" style="margin-bottom: 10px;">
+        <h1 class="heading">Servic<span>es</span></h1>
+    </div>
+    <h3 class="info" style="color: deeppink;">Nous organisons, vous célébrez</h3>
+    <p class="info">"Certains cherchent un bel endroit. D'autres rendent un endroit magnifique."</p>
+
+    <div class="swiper services-swiper">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide service-slide">
+                <img src="images/user1.jpg" alt="Corporate event">
+                <div class="service-caption">
+                    <h4>Corporate event</h4>
+                </div>
+            </div>
+
+            <div class="swiper-slide service-slide">
+                <img src="images/user2.jpg" alt="Birthday party">
+                <div class="service-caption">
+                    <h4>Birthday party</h4>
+                </div>
+            </div>
+
+            <div class="swiper-slide service-slide">
+                <img src="images/image6.jpg" alt="Mariage reception">
+                <div class="service-caption">
+                    <h4>Mariage reception</h4>
+                </div>
+            </div>
+
+            <div class="swiper-slide service-slide">
+                <img src="images/image10.jpg" alt="Fashion event">
+                <div class="service-caption">
+                    <h4>Fashion event</h4>
+                </div>
+            </div>
+
+            <div class="swiper-slide service-slide">
+                <img src="images/image7.jpg" alt="Birthday decoration">
+                <div class="service-caption">
+                    <h4>Birthday decoration</h4>
+                </div>
+            </div>
+
+            <div class="swiper-slide service-slide">
+                <img src="images/image2.jpg" alt="Mariage decoration">
+                <div class="service-caption">
+                    <h4>Mariage decoration</h4>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</section>
+
+<!-- Popup détail service -->
+<div class="service-modal" id="serviceModal">
+    <div class="service-modal-backdrop"></div>
+    <div class="service-modal-content">
+        <button class="service-modal-close" aria-label="Fermer">&times;</button>
+
+        <div class="service-modal-body">
+            <div class="service-modal-image">
+                <img src="" alt="" id="serviceModalImage">
+            </div>
+            <div class="service-modal-text">
+                <h3 id="serviceModalTitle">Titre du service</h3>
+                <p id="serviceModalDesc">
+                    Description du service, personnalisable pour chaque événement.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--======================= Package choose price =======================-->
+
+<section class="price" id="price">
+    <div class="about-title">
+        <div class="about-title-frame">
+            <h1 class="heading">Nos <span>Packs</span></h1>
+        </div>
+    </div>
+
+    <div class="price-container">
+        <div class="price-box" data-pack="Pack 01" data-price="$ 3 500">
+            <h3 class="package">Pack 01</h3>
+            <p class="tagline">Idéal pour les mariages intimistes</p>
+            <h3 class="amount">$ 3 500</h3>
+            <p><i class="fa-solid fa-square-check"></i>6 heures de couverture</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance marié(e)</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance fiançailles</p>
+            <p><i class="fa-solid fa-square-check"></i>Retouche des photos</p>
+            <p><i class="fa-solid fa-square-check"></i>Galerie en ligne</p>
+            <button type="button" class="btn pack-book-btn">Réserver ce pack</button>
+        </div>
+
+        <div class="price-box featured" data-pack="Pack 02" data-price="$ 4 500">
+            <span class="price-badge">Le plus populaire</span>
+            <h3 class="package">Pack 02</h3>
+            <p class="tagline">Le meilleur rapport qualité/prix</p>
+            <h3 class="amount">$ 4 500</h3>
+            <p><i class="fa-solid fa-square-check"></i>8 heures de couverture</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance marié(e)</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance fiançailles</p>
+            <p><i class="fa-solid fa-square-check"></i>Retouche des photos</p>
+            <p><i class="fa-solid fa-square-check"></i>Galerie en ligne</p>
+            <button type="button" class="btn pack-book-btn">Réserver ce pack</button>
+        </div>
+
+        <div class="price-box" data-pack="Pack 03" data-price="$ 3 500">
+            <h3 class="package">Pack 03</h3>
+            <p class="tagline">Avec album photo personnalisé</p>
+            <h3 class="amount">$ 3 500</h3>
+            <p><i class="fa-solid fa-square-check"></i>6 heures de couverture</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance marié(e)</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance fiançailles</p>
+            <p><i class="fa-solid fa-square-check"></i>Album 8 x 8 personnalisé</p>
+            <p><i class="fa-solid fa-square-check"></i>Retouche des photos</p>
+            <p><i class="fa-solid fa-square-check"></i>Galerie en ligne</p>
+            <button type="button" class="btn pack-book-btn">Réserver ce pack</button>
+        </div>
+
+        <div class="price-box" data-pack="Pack 04" data-price="$ 5 500">
+            <h3 class="package">Pack 04</h3>
+            <p class="tagline">Expérience complète haut de gamme</p>
+            <h3 class="amount">$ 5 500</h3>
+            <p><i class="fa-solid fa-square-check"></i>10 heures de couverture</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance marié(e)</p>
+            <p><i class="fa-solid fa-square-check"></i>2 albums parents</p>
+            <p><i class="fa-solid fa-square-check"></i>Toile / Canvas</p>
+            <p><i class="fa-solid fa-square-check"></i>Album 8 x 8 personnalisé</p>
+            <p><i class="fa-solid fa-square-check"></i>Séance fiançailles</p>
+            <p><i class="fa-solid fa-square-check"></i>Retouche des photos</p>
+            <p><i class="fa-solid fa-square-check"></i>Galerie en ligne</p>
+            <button type="button" class="btn pack-book-btn">Réserver ce pack</button>
+        </div>
+    </div>
+
+    <p class="price-note">
+        Tous nos packs incluent un accompagnement personnalisé avant, pendant et après votre événement.
+    </p>
+
+    <p class="price-guarantee">
+        Paiement sécurisé &nbsp;•&nbsp; Contrat clair &nbsp;•&nbsp; Équipe disponible 7j/7
+    </p>
+
+    <div class="price-faq">
+        <h3>Questions fréquentes</h3>
+        <details>
+            <summary>Pouvons-nous personnaliser un pack&nbsp;?</summary>
+            <p>Oui, chaque pack peut être ajusté selon votre budget et vos attentes (décor, durée, options supplémentaires).</p>
+        </details>
+        <details>
+            <summary>Comment se passe le paiement&nbsp;?</summary>
+            <p>Un acompte est versé à la réservation, le solde est réglé après l’événement selon les modalités convenues.</p>
+        </details>
+        <details>
+            <summary>Combien de temps à l’avance devons-nous réserver&nbsp;?</summary>
+            <p>Idéalement 1 à 3 mois avant la date, afin de garantir la disponibilité de notre équipe.</p>
+        </details>
+    </div>
+</section>
+
+
+
+<!-- ======================Gallery====================== -->
+<section class="gallery" id="gallery">
+    <div class="about-title">
+        <div class="about-title-frame">
+            <h1 class="heading">Notre <span>Galerie</span></h1>
+        </div>
+    </div>
+    <p class="gallery-note">Plus de 100 événements réalisés : mariages, anniversaires, soirées d’entreprise et cérémonies privées.</p>
+
+
+    <div class="container gallery-container">
+        <div class="inner-box">
+            <div class="gallery-box" data-title="Mariage traditionnel" data-desc="Ambiance chaleureuse, rituels authentiques et décor inspiré de vos traditions.">
+                <img src="images/G1.jpg" alt="Mariage traditionnel">
+                <div class="gallery-overlay">
+                    <h3>Mariage traditionnel</h3>
+                    <p>Ambiance élégante et moments inoubliables, capturés dans chaque détail.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Mariage civil" data-desc="Une cérémonie chic et moderne, pensée pour refléter votre histoire.">
+                <img src="images/G2.jpg" alt="Mariage civil">
+                <div class="gallery-overlay">
+                    <h3>Mariage civil</h3>
+                    <p>Une célébration sobre et raffinée pour dire “oui” entourés de vos proches.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Mariage événement" data-desc="Scénographie complète, lumière, fleurs et ambiance sur mesure.">
+                <img src="images/G3.jpg" alt="Mariage événement">
+                <div class="gallery-overlay">
+                    <h3>Mariage événement</h3>
+                    <p>Une mise en scène unique pour sublimer chaque instant de votre journée.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Anniversaire" data-desc="Une fête personnalisée, haute en couleurs, pour marquer une nouvelle année.">
+                <img src="images/G4.jpg" alt="Anniversaire événement">
+                <div class="gallery-overlay">
+                    <h3>Anniversaire événement</h3>
+                    <p>Décor, animations et surprises pour une soirée mémorable.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Cérémonie de diplôme" data-desc="Un décor élégant pour célébrer vos réussites académiques.">
+                <img src="images/G5.jpg" alt="Cérémonie de diplôme">
+                <div class="gallery-overlay">
+                    <h3>Diplôme événement</h3>
+                    <p>Une scénographie soignée pour vos remises de diplômes et succès.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Célébration de diplôme" data-desc="Une ambiance festive pour immortaliser ce moment clé.">
+                <img src="images/G6.jpg" alt="Célébration de diplôme">
+                <div class="gallery-overlay">
+                    <h3>Diplôme événement</h3>
+                    <p>Une fête qui met à l’honneur vos efforts et votre parcours.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Célébration de diplôme" data-desc="Une ambiance festive pour immortaliser ce moment clé.">
+                <img src="images/image6.jpg" alt="Célébration de diplôme">
+                <div class="gallery-overlay">
+                    <h3>Célébration de votre mariage</h3>
+                    <p>Une fête qui met à l’honneur vos efforts et votre parcours.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Célébration de diplôme" data-desc="Une ambiance festive pour immortaliser ce moment clé.">
+                <img src="images/user1.jpg" alt="Célébration de diplôme">
+                <div class="gallery-overlay">
+                    <h3>Célébration de votre mariage</h3>
+                    <p>Une fête qui met à l’honneur vos efforts et votre parcours.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Célébration de diplôme" data-desc="Une ambiance festive pour immortaliser ce moment clé.">
+                <img src="images/G7.jpg" alt="Célébration de diplôme">
+                <div class="gallery-overlay">
+                    <h3>Portrait de votre mariage</h3>
+                    <p>Une fête qui met à l’honneur vos efforts et votre parcours.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+
+            <div class="gallery-box" data-title="Célébration de diplôme" data-desc="Une ambiance festive pour immortaliser ce moment clé.">
+                <img src="images/G8.jpg" alt="Célébration de diplôme">
+                <div class="gallery-overlay">
+                    <h3>Portrait de votre mariage</h3>
+                    <p>Une fête qui met à l’honneur vos efforts et votre parcours.</p>
+                    <span class="gallery-zoom">Voir en grand</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="gallery-modal" id="galleryModal">
+    <div class="gallery-modal-backdrop"></div>
+    <div class="gallery-modal-content">
+        <button class="gallery-modal-close" aria-label="Fermer">&times;</button>
+
+        <div class="gallery-modal-body">
+            <div class="gallery-modal-image">
+                <img src="" alt="" id="galleryModalImage">
+            </div>
+            <div class="gallery-modal-text">
+                <h3 id="galleryModalTitle">Titre</h3>
+                <p id="galleryModalDesc">Description détaillée de l’événement.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--=================== Review section ===================-->
+<section class="review" id="review">
+    <div class="about-title">
+        <div class="about-title-frame">
+            <h1 class="heading">Avis <span>Clients</span></h1>
+        </div>
+    </div>
+
+    <div class="review-header">
+        <p class="review-score">
+            Note moyenne : <span>4,8/5</span> basée sur plus de 250 événements réussis.
+        </p>
+        <p class="review-sub">
+            Ils nous ont fait confiance pour leurs mariages, anniversaires et événements d’entreprise.
+        </p>
+    </div>
+
+    <div class="review-sec">
+        <div class="review-box">
+            <i class="fa-solid fa-quote-right"></i>
+            <div class="user">
+                <img src="images/user3.jpg" alt="Photo de Mena Karkute">
+                <div class="user-info">
+                    <h3>Mena Karkute</h3>
+                    <span>Mariage traditionnel</span>
+                </div>
+            </div>
+            <p>“Une équipe à l’écoute, organisée et créative. Notre mariage a dépassé toutes nos attentes, du décor à l’ambiance générale.”</p>
+            <div class="rate">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half"></i>
+                </div>
+                <p><i class="fa-solid fa-heart heart-icon"></i> 4,5k</p>
+            </div>
+        </div>
+
+        <div class="review-box">
+            <i class="fa-solid fa-quote-right"></i>
+            <div class="user">
+                <img src="images/user4.jpg" alt="Photo de Kelly Josiane">
+                <div class="user-info">
+                    <h3>Kelly Josiane</h3>
+                    <span>Anniversaire surprise</span>
+                </div>
+            </div>
+            <p>“Tout était parfaitement coordonné. Les invités ont adoré, et j’ai pu profiter de ma soirée sans me soucier de rien.”</p>
+            <div class="rate">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-heart heart-icon"></i> 3,5k</p>
+            </div>
+        </div>
+
+        <div class="review-box">
+            <i class="fa-solid fa-quote-right"></i>
+            <div class="user">
+                <img src="images/user5.jpg" alt="Photo de Maria Duplet">
+                <div class="user-info">
+                    <h3>Maria Duplet</h3>
+                    <span>Gala d’entreprise</span>
+                </div>
+            </div>
+            <p>“Un événement élégant et fluide du début à la fin. L’équipe a su sublimer notre image auprès de nos invités.”</p>
+            <div class="rate">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half"></i>
+                </div>
+                <p><i class="fa-solid fa-heart heart-icon"></i> 6,5k</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!--=================== Contact Us ===================-->
+<footer class="contact" id="contact">
+    <div class="about-title">
+        <div class="about-title-frame">
+            <h1 class="heading">Contact<span>ez-nous</span></h1>
+        </div>
+    </div>
+
+    <div class="contact-inner">
+        <!-- Colonne carte / adresse -->
+        <!-- Colonne carte / adresse -->
+        <div class="contact-inner-col">
+            <h1>
+                <i class="fa-solid fa-magnifying-glass-location"></i>
+                Nous trouver
+            </h1>
+            <p class="contact-text">
+                41 Ngousso, Immeuble Coco 145chgrt14<br>
+                Yaoundé, Cameroun
+            </p>
+
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.6740385268004!2d11.531340775022114!3d3.8798849960938844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x108bc58f03b2a315%3A0xd57302cfd85a85ab!2sRte%20de%20Ngousso%2C%20Yaound%C3%A9!5e0!3m2!1sfr!2scm!4v1770547686360!5m2!1sfr!2scm"
+            width="100%"
+            height="260"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <div class="contact-infos">
+            <div class="contact-info-row">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                    <span>WhatsApp</span>
+                    <p>+237 674 125 896 / +237 696 325 847</p>
+                </div>
+            </div>
+
+            <div class="contact-info-row">
+                <i class="fa-solid fa-house"></i>
+                <div>
+                    <span>Ville</span>
+                    <p>Yaoundé, Cameroun</p>
+                </div>
+            </div>
+
+            <div class="contact-info-row">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <span>E-mail</span>
+                    <p>contact@kroco-france.com</p>
+                </div>
+            </div>
+
+            <div class="contact-info-row">
+                <i class="fa-solid fa-clock"></i>
+                <div>
+                    <span>Horaires</span>
+                    <p>Lun - Sam : 8h00 - 19h30</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Colonne formulaire -->
+    <div class="contact-inner-col">
+        <h1>Réserver un événement</h1>
+        <p class="contact-text">
+            Nous serions ravis de parler de votre projet. Remplissez le formulaire et nous vous recontactons rapidement.
+        </p>
+
+        <form action="#" id="formdetails">
+            <!-- Infos pack pré-remplies depuis le bouton "Réserver ce pack" (logique à faire en JS) -->
+            <div class="contact-pack">
+                <div class="field-group">
+                    <label for="selectedPack">Pack choisi</label>
+                    <input type="text" id="selectedPack" name="selectedPack"
+                    placeholder="Sélectionnez un pack dans la section Nos Packs"
+                    readonly>
+                </div>
+
+                <div class="field-group">
+                    <label for="selectedPrice">Prix indicatif</label>
+                    <input type="text" id="selectedPrice" name="selectedPrice"
+                    placeholder="Prix du pack"
+                    readonly>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" 
+                placeholder="Entrez votre nom" required>
+            </div>
+
+            <div class="field-group">
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" 
+                placeholder="Entrez votre e-mail" required>
+            </div>
+
+            <div class="field-group">
+                <label for="mobile">Téléphone</label>
+                <input type="text" id="mobile" name="mobile" 
+                placeholder="Entrez votre numéro" required>
+            </div>
+
+            <div class="field-group">
+                <label for="msg">Votre message</label>
+                <textarea name="msg" id="msg" rows="6"
+                placeholder="Parlez-nous de votre événement (date, type, nombre d’invités, lieu, etc.)"
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Envoyer le message</button>
+        </form>
+    </div>
+</div>
+</footer>
+<div class="toast" id="packToast">
+    <i class="fa-solid fa-circle-check"></i>
+    <div class="toast-text">
+        <strong>Pack sélectionné</strong>
+        <span id="toastMessage">Votre pack a été ajouté au formulaire de contact.</span>
+    </div>
+</div>
+
+<!-- ======================Footer====================== -->
+<footer class="site-footer">
+    <div class="cont-container">
+        <!-- Colonne 1 : marque + réseaux -->
+        <div class="f-container">
+            <h2>Kroco-France Events</h2>
+            <p>
+                Agence spécialisée dans l’organisation de mariages, anniversaires et événements d’entreprise,
+                en France et au Cameroun. Nous créons des expériences élégantes, chaleureuses et mémorables.
+            </p>
+            <div class="social">
+                <a href="#" aria-label="Facebook" data-tooltip="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" aria-label="Messenger" data-tooltip="Messenger">
+                    <i class="fa-brands fa-facebook-messenger"></i>
+                </a>
+                <a href="#" aria-label="Instagram" data-tooltip="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="TikTok" data-tooltip="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="#" aria-label="X / Twitter" data-tooltip="X / Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn" data-tooltip="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Pinterest" data-tooltip="Pinterest">
+                    <i class="fa-brands fa-pinterest"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Colonne 2 : villes desservies -->
+        <div class="f-container">
+            <h3>Villes desservies</h3>
+            <a href="#contact"><i class="fa-solid fa-circle-arrow-right"></i>Yaoundé</a>
+            <a href="#contact"><i class="fa-solid fa-circle-arrow-right"></i>Douala</a>
+            <a href="#contact"><i class="fa-solid fa-circle-arrow-right"></i>Ebolowa</a>
+            <a href="#contact"><i class="fa-solid fa-circle-arrow-right"></i>Garoua</a>
+            <a href="#contact"><i class="fa-solid fa-circle-arrow-right"></i>Buea</a>
+        </div>
+
+        <!-- Colonne 3 : newsletter -->
+        <div class="f-container">
+            <h3>Notre newsletter</h3>
+            <p>Recevez nos idées d’événements, promotions et inspirations directement par e-mail.</p>
+            <div class="footer-newsletter">
+                <input type="email" name="footer-email"
+                placeholder="Entrez votre e-mail">
+                <button class="btn">S’abonner</button>
+            </div>
+            <span class="newsletter-note">Pas de spam, uniquement de belles idées pour vos événements.</span>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <div class="copy-text">
+            <p>© 2026 Kroco-France Events. Tous droits réservés.</p>
+            <p class="copy-sub">Conception & réalisation : Knowledge Place ORD Corporation.</p>
+        </div>
+        <a href="#Home" class="back-to-top" aria-label="Retour en haut">
+            <i class="fa-solid fa-circle-arrow-up"></i>
+        </a>
+    </div>
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
